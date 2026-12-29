@@ -1,15 +1,24 @@
 <script setup>
+import { Head } from '@inertiajs/vue3';
 import PublicLayout from '../../../Layouts/PublicLayout.vue';
+import WelcomeHero from '../../../Components/Public/Home/WelcomeHero.vue';
+import PrincipalWelcome from '../../../Components/Public/Home/PrincipalWelcome.vue';
+import InfoCard from '../../../Components/Public/Cards/InfoCard.vue';
+import SectionHeading from '../../../Components/UI/SectionHeading.vue';
 </script>
 
 <template>
     <PublicLayout>
-        <section class="mx-auto max-w-6xl px-6 py-20 sm:py-28">
-            <p class="mb-4 font-semibold uppercase tracking-[0.18em] text-primary-700">Madrasah Aliyah Negeri 20 Jakarta</p>
-            <h1 class="max-w-3xl text-4xl font-bold tracking-tight text-slate-900 sm:text-6xl">Belajar, bertumbuh, dan mengabdi.</h1>
-            <p class="mt-6 max-w-2xl text-lg leading-8 text-slate-600">Selamat datang di website profil MAN 20 Jakarta. Informasi resmi madrasah akan tersedia di sini.</p>
-            <a href="#profil" class="mt-8 inline-flex rounded-lg bg-primary-700 px-5 py-3 font-semibold text-white hover:bg-primary-800">Kenali madrasah</a>
+        <Head title="Beranda" />
+        <WelcomeHero />
+        <PrincipalWelcome />
+        <section class="mx-auto max-w-6xl px-5 pb-16 pt-24 sm:px-8 sm:pb-20 sm:pt-28">
+            <SectionHeading title="Jelajahi MAN 20 Jakarta" description="Pilih bagian yang ingin Anda kenali. Informasi sekolah resmi akan ditambahkan setelah dikonfirmasi." />
+            <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                <InfoCard title="Profil madrasah" description="Informasi umum dan identitas madrasah." href="/profil" />
+                <InfoCard title="Akademik" description="Informasi kegiatan dan layanan akademik." href="/akademik" />
+                <InfoCard title="Informasi" description="Berita, pengumuman, agenda, prestasi, dan galeri." href="/informasi/berita" />
+            </div>
         </section>
-        <section id="profil" class="border-y border-stone-200 bg-white"><div class="mx-auto max-w-6xl px-6 py-14"><h2 class="text-2xl font-bold">Profil madrasah</h2><p class="mt-3 max-w-2xl text-slate-600">Konten profil resmi dapat dikelola setelah kebutuhan dan sumber informasinya ditetapkan.</p></div></section>
     </PublicLayout>
 </template>

@@ -1,3 +1,3 @@
 # Routing
 
-`routes/web.php` saat ini mendefinisikan `public.home` dan `admin.dashboard`. Dashboard memakai middleware `auth`; sistem login belum dibuat. File modul route ditunda agar tidak menambah lapisan tanpa manfaat nyata.
+`routes/web.php` mendaftarkan halaman publik dari satu map dan area admin dari map kedua. Nama route menggunakan prefix `public.` dan `admin.`. Admin memakai middleware `auth`. Rute `/login` saat ini hanya menampilkan status bahwa autentikasi belum dibuat; belum ada form maupun proses login.

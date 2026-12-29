@@ -1,0 +1,13 @@
+body {
+    min-width: 320px;
+    margin: 0;
+    color: #26332b;
+    background: #f8faf8;
+}
+
+a { color: inherit; }
+
+::selection {
+    color: #203a2e;
+    background: #ffe18a;
+}

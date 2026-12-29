@@ -10,10 +10,10 @@ Setelah koneksi registry pulih, jalankan:
 
 ```sh
 composer install
-composer require inertiajs/inertia-laravel:^2.0
 npm install
-npm install vue@^3.5 @inertiajs/vue3@^2 @vitejs/plugin-vue@^5 tailwindcss@^3.4 postcss@^8 autoprefixer@^10
 npm run dev
 ```
+
+Dependensi JavaScript dicatat di `package.json`; `npm install` membuat `node_modules` dan `package-lock.json`. Adapter Laravel Inertia masih perlu dipasang dengan `composer require inertiajs/inertia-laravel:^2.0` setelah akses Packagist pulih.
 
 Production build: `npm run build`. Jangan jalankan migrasi sebelum pilihan database dibuat. Lihat folder `docs/` dan `AI_RULES.md`.

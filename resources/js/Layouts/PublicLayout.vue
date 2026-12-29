@@ -1,18 +1,17 @@
 <script setup>
-import { Link } from '@inertiajs/vue3';
+import { computed } from 'vue';
+import { usePage } from '@inertiajs/vue3';
+import PublicNavigation from '../Components/Public/Navigation/PublicNavigation.vue';
+import PublicFooter from '../Components/Public/Footer/PublicFooter.vue';
 
-defineProps({ appName: { type: String, default: 'MAN 20 Jakarta' } });
+const page = usePage();
+const isHome = computed(() => page.url.split('?')[0] === '/');
 </script>
 
 <template>
     <div class="min-h-screen bg-stone-50 text-slate-800">
-        <header class="border-b border-stone-200 bg-white">
-            <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Navigasi utama">
-                <Link href="/" class="font-bold text-primary-700">{{ appName }}</Link>
-                <Link href="/admin" class="text-sm font-medium text-primary-700 hover:underline">Admin</Link>
-            </nav>
-        </header>
-        <main><slot /></main>
-        <footer class="mt-16 border-t border-stone-200 px-6 py-8 text-center text-sm text-slate-500">MAN 20 Jakarta</footer>
+        <PublicNavigation />
+        <main :class="isHome ? '' : 'pt-[104px]'"><slot /></main>
+        <PublicFooter />
     </div>
 </template>
