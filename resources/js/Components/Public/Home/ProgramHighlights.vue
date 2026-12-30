@@ -1,5 +1,6 @@
 <script setup>
 import { Atom, BookOpen, Globe, Palette } from '@lucide/vue';
+import { Link } from '@inertiajs/vue3';
 
 const studentPhoto = '/storage/homepage/murid-highlights.jpg';
 const programDecoration = '/storage/homepage/dekorasi-program%20highlights.svg';
@@ -56,13 +57,22 @@ const programs = [
                     <article
                         v-for="(program, index) in programs"
                         :key="program.title"
-                        class="relative flex min-h-[190px] flex-col items-center rounded-2xl border border-dashed border-primary-700/70 bg-white px-3 pb-4 pt-5 text-center shadow-[0_5px_0_rgba(49,91,69,.08)] transition duration-300 hover:-translate-y-1 hover:border-primary-700 hover:shadow-[0_10px_22px_rgba(31,54,43,.12)]"
+                        class="group relative flex min-h-[190px] flex-col items-center rounded-2xl bg-white px-3 pb-4 pt-5 text-center shadow-[0_8px_20px_rgba(31,54,43,.08)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_12px_24px_rgba(31,54,43,.14)]"
                     >
-                        <span class="absolute left-3 top-3 grid h-5 min-w-5 place-items-center rounded-md bg-primary-700 px-1 text-[10px] font-bold leading-none text-white">{{ index + 1 }}</span>
-                        <component :is="program.icon" :size="42" :stroke-width="1.8" class="mt-1 text-primary-700" aria-hidden="true" />
-                        <h3 class="mt-3 text-[13px] font-bold leading-[1.25] text-primary-800">{{ program.title }}</h3>
-                        <p class="mt-1.5 text-[11px] font-medium leading-[1.35] text-[#252525]">{{ program.description }}</p>
+                        <svg class="pointer-events-none absolute inset-0 z-0 h-full w-full text-[#b8c0bb] transition-colors duration-300 group-hover:text-primary-700" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                            <rect x="1.2" y="1.2" width="97.6" height="97.6" rx="12" fill="#fff" stroke="currentColor" stroke-width="1.7" stroke-dasharray="5 7" vector-effect="non-scaling-stroke" />
+                        </svg>
+                        <span class="absolute left-3 top-3 z-10 grid h-5 min-w-5 place-items-center rounded-md bg-primary-700 px-1 text-[10px] font-bold leading-none text-white">{{ index + 1 }}</span>
+                        <component :is="program.icon" :size="42" :stroke-width="1.8" class="relative z-10 mt-1 text-primary-700" aria-hidden="true" />
+                        <h3 class="relative z-10 mt-3 text-[13px] font-bold leading-[1.25] text-primary-800">{{ program.title }}</h3>
+                        <p class="relative z-10 mt-1.5 text-[11px] font-medium leading-[1.35] text-[#252525]">{{ program.description }}</p>
                     </article>
+                </div>
+                <div class="mt-5 flex justify-end">
+                    <Link href="/program-unggulan" class="group inline-flex items-center gap-2 rounded-full px-1 py-2 text-sm font-bold text-primary-700 transition-colors hover:text-primary-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#FFB823] focus-visible:ring-offset-2">
+                        Lihat semua program
+                        <svg aria-hidden="true" viewBox="0 0 24 24" class="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 12h15m-6-6 6 6-6 6" /></svg>
+                    </Link>
                 </div>
             </div>
         </div>

@@ -12,12 +12,12 @@ const mobileFog = {
 };
 
 const desktopFog = {
-    backgroundImage: 'linear-gradient(90deg, rgba(250,249,243,.92) 0%, rgba(250,249,243,.84) 28%, rgba(250,249,243,.62) 42%, rgba(250,249,243,.35) 53%, rgba(250,249,243,.12) 65%, rgba(250,249,243,0) 78%, rgba(250,249,243,0) 100%), linear-gradient(180deg, rgba(250,249,243,.12) 0%, rgba(250,249,243,0) 24%)',
+    backgroundImage: 'linear-gradient(90deg, rgba(250,249,243,.82) 0%, rgba(250,249,243,.72) 23%, rgba(250,249,243,.48) 40%, rgba(250,249,243,.24) 54%, rgba(250,249,243,.06) 68%, rgba(250,249,243,0) 78%, rgba(250,249,243,0) 100%), linear-gradient(180deg, rgba(250,249,243,.10) 0%, rgba(250,249,243,0) 24%)',
 };
 
 const progressiveBlur = {
-    WebkitMaskImage: 'linear-gradient(90deg, #000 0%, #000 34%, rgba(0,0,0,.85) 46%, rgba(0,0,0,.48) 59%, transparent 78%)',
-    maskImage: 'linear-gradient(90deg, #000 0%, #000 34%, rgba(0,0,0,.85) 46%, rgba(0,0,0,.48) 59%, transparent 78%)',
+    WebkitMaskImage: 'linear-gradient(90deg, #000 0%, #000 26%, rgba(0,0,0,.72) 42%, rgba(0,0,0,.25) 56%, transparent 70%)',
+    maskImage: 'linear-gradient(90deg, #000 0%, #000 26%, rgba(0,0,0,.72) 42%, rgba(0,0,0,.25) 56%, transparent 70%)',
 };
 </script>
 
@@ -25,24 +25,24 @@ const progressiveBlur = {
     <section id="home-hero" class="relative isolate min-h-[650px] overflow-hidden bg-white sm:min-h-[680px] lg:min-h-[700px]">
         <div
             aria-hidden="true"
-            class="absolute inset-x-0 bottom-[11.5rem] top-0 -z-30 bg-cover bg-[position:62%_center] sm:bottom-[6.5rem] sm:bg-[position:55%_center] xl:bottom-16 xl:bg-right"
+            class="absolute inset-x-0 bottom-[14rem] top-0 -z-30 bg-cover bg-[position:62%_center] sm:bottom-[9rem] sm:bg-[position:55%_center] xl:bottom-[6.5rem] xl:bg-right"
             :style="{ backgroundImage: `url('${heroImage}')` }"
         />
-        <div aria-hidden="true" class="absolute inset-x-0 bottom-[11.5rem] top-0 -z-20 bg-black/25 sm:bottom-[6.5rem] xl:bottom-16" />
-        <div aria-hidden="true" class="absolute inset-x-0 bottom-[11.5rem] top-0 -z-[15] sm:bottom-[6.5rem] xl:bottom-16" :style="photoTint" />
-        <div aria-hidden="true" class="absolute inset-x-0 bottom-[11.5rem] top-0 -z-10 sm:hidden" :style="mobileFog" />
-        <div aria-hidden="true" class="absolute inset-x-0 bottom-[6.5rem] top-0 -z-10 hidden sm:block xl:bottom-16" :style="desktopFog" />
-        <div aria-hidden="true" class="pointer-events-none absolute bottom-[11.5rem] left-0 top-0 -z-[5] w-full backdrop-blur-[2px] sm:bottom-[6.5rem] sm:w-[78%] sm:backdrop-blur-[4px] xl:bottom-16" :style="progressiveBlur" />
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-[14rem] top-0 -z-20 bg-black/25 sm:bottom-[9rem] xl:bottom-[6.5rem]" />
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-[14rem] top-0 -z-[15] sm:bottom-[9rem] xl:bottom-[6.5rem]" :style="photoTint" />
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-[14rem] top-0 -z-10 sm:hidden" :style="mobileFog" />
+        <div aria-hidden="true" class="absolute inset-x-0 bottom-[9rem] top-0 -z-10 hidden sm:block xl:bottom-[6.5rem]" :style="desktopFog" />
+        <div aria-hidden="true" class="pointer-events-none absolute bottom-[14rem] left-0 top-0 -z-[5] w-full backdrop-blur-[2px] sm:bottom-[9rem] sm:w-[78%] sm:backdrop-blur-[4px] xl:bottom-[6.5rem]" :style="progressiveBlur" />
 
-        <div class="relative z-10 mx-auto max-w-[1350px] px-5 pb-0 pt-36 sm:px-8 sm:pt-40 lg:pt-[190px]">
-            <div class="max-w-[780px]">
-                <h1 class="text-[2.5rem] font-extrabold leading-[1.07] tracking-[-0.035em] text-primary-700 sm:text-[3.5rem] xl:text-[3.75rem]">
+        <div class="relative z-10 mx-auto max-w-[1350px] px-5 pb-10 pt-36 sm:px-8 sm:pt-40 lg:pt-[180px]">
+            <div class="max-w-[740px]">
+                <h1 class="text-[2.4rem] font-extrabold leading-[1.07] tracking-[-0.035em] text-primary-700 sm:text-[3.35rem] xl:text-[3.5rem]">
                     <span class="block">Mencetak Generasi</span>
                     <span class="mt-1 block text-[#FFB823]">Unggul dan Berkarakter</span>
                 </h1>
 
-                <p class="mt-4 max-w-[760px] text-base font-medium leading-7 text-[#424242] sm:text-lg sm:leading-[1.45] xl:text-xl">
-                    Membangun generasi berprestasi yang berlandaskan nilai-nilai Islam, berakhlak mulia, serta siap menghadapi tantangan masa depan melalui pendidikan yang unggul, inovatif, dan berwawasan global.
+                <p class="mt-4 max-w-[700px] text-base font-medium leading-7 text-[#424242] sm:text-lg sm:leading-[1.5]">
+                    Membentuk generasi berilmu, berakhlak mulia, dan siap berkontribusi melalui pendidikan unggul yang berlandaskan nilai-nilai Islam.
                 </p>
 
                 <div class="mt-6 flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center sm:mt-8">
@@ -59,7 +59,7 @@ const progressiveBlur = {
                 </div>
             </div>
 
-            <FeatureHighlights class="relative z-10 mt-14 sm:mt-16" />
+            <FeatureHighlights class="relative z-10 mt-12 translate-y-10 sm:mt-14" />
         </div>
     </section>
 </template>

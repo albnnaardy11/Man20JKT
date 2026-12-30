@@ -15,7 +15,7 @@ import { ArrowRight } from '@lucide/vue';
                 <p class="mt-2 max-w-[560px] text-sm font-medium leading-5 text-white/95 sm:text-base md:text-sm lg:text-base">
                     Mari bergabung bersama kami, wujudkan masa depan yang lebih baik!
                 </p>
-                <a href="/ppdb" class="group mt-4 inline-flex min-h-10 min-w-[122px] items-center justify-between gap-4 rounded-full bg-[#FFB823] px-4.5 py-2.5 text-xs font-bold text-primary-800 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-[#ffc94f] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary-700 md:mt-4 md:min-h-[54px] md:min-w-[198px] md:px-6 md:text-sm">
+                <a href="/ppdb" class="group mt-4 inline-flex min-h-10 min-w-[122px] items-center justify-center gap-2 rounded-full bg-[#FFB823] px-4 py-2.5 text-xs font-bold text-primary-800 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-[#ffc94f] hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-primary-700 md:mt-4 md:min-h-[54px] md:min-w-[170px] md:px-5 md:text-sm">
                     Selengkapnya
                     <ArrowRight :size="16" :stroke-width="2.3" class="transition-transform duration-300 group-hover:translate-x-0.5" />
                 </a>

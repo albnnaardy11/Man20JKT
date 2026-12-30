@@ -26,9 +26,12 @@ const facilities = [
                 </p>
 
                 <div class="mt-5 grid grid-cols-2 gap-3 min-[500px]:grid-cols-4 lg:mt-5 lg:gap-2.5">
-                    <div v-for="facility in facilities" :key="facility.name" class="group flex min-h-[105px] flex-col items-center justify-center gap-2 rounded-[12px] border border-[#ecefeb] bg-white px-2 py-3 text-center shadow-[0_6px_18px_rgba(34,53,41,.08)] transition duration-300 hover:-translate-y-1 hover:border-primary-200 hover:shadow-[0_12px_24px_rgba(34,53,41,.12)] sm:min-h-[105px] sm:gap-2.5">
-                        <component :is="facility.icon" :size="34" :stroke-width="2.5" :class="facility.tone === 'gold' ? 'text-[#C29A4F]' : 'text-primary-700'" class="transition-transform duration-300 group-hover:scale-105" aria-hidden="true" />
-                        <span class="text-[11px] font-semibold leading-[1.25] text-[#424242] sm:text-xs">{{ facility.name }}</span>
+                    <div v-for="facility in facilities" :key="facility.name" class="group relative flex min-h-[105px] flex-col items-center justify-center gap-2 rounded-[12px] bg-white px-2 py-3 text-center shadow-[0_8px_20px_rgba(31,54,43,.08)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_12px_24px_rgba(31,54,43,.14)] sm:min-h-[105px] sm:gap-2.5">
+                        <svg class="pointer-events-none absolute inset-0 z-0 h-full w-full text-[#b8c0bb] transition-colors duration-300 group-hover:text-primary-700" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                            <rect x="1.2" y="1.2" width="97.6" height="97.6" rx="10" fill="#fff" stroke="currentColor" stroke-width="1.7" stroke-dasharray="5 7" vector-effect="non-scaling-stroke" />
+                        </svg>
+                        <component :is="facility.icon" :size="34" :stroke-width="2.5" :class="facility.tone === 'gold' ? 'text-[#C29A4F]' : 'text-primary-700'" class="relative z-10 transition-transform duration-300 group-hover:scale-105" aria-hidden="true" />
+                        <span class="relative z-10 text-[11px] font-semibold leading-[1.25] text-[#424242] sm:text-xs">{{ facility.name }}</span>
                     </div>
                 </div>
 

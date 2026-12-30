@@ -5,6 +5,7 @@ export const PUBLIC_NAVIGATION = [
         { label: 'Kontak', href: '/kontak' },
     ] },
     { label: 'Akademik', items: [
+        { label: 'Program Unggulan', href: '/program-unggulan' },
         { label: 'Informasi Akademik', href: '/akademik' },
     ] },
     { label: 'Informasi', items: [

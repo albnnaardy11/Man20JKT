@@ -27,6 +27,7 @@ Route::get('/login', fn () => Inertia::render('Auth/Login'))->name('login');
 $publicPages = [
     'profil' => ['about', 'Public/About/Index'],
     'akademik' => ['academic', 'Public/Academic/Index'],
+    'program-unggulan' => ['programs', 'Public/Programs/Index'],
     'informasi/berita' => ['information.news', 'Public/Information/News/Index'],
     'informasi/pengumuman' => ['information.announcements', 'Public/Information/Announcements/Index'],
     'informasi/agenda' => ['information.events', 'Public/Information/Events/Index'],
