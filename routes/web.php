@@ -19,6 +19,9 @@ use Inertia\Inertia;
 */
 
 Route::get('/', HomeController::class)->name('public.home');
+Route::get('/virtual-tour', PublicPageController::class)
+    ->defaults('component', 'Public/VirtualTour/Index')
+    ->name('public.virtual-tour');
 Route::get('/login', fn () => Inertia::render('Auth/Login'))->name('login');
 
 $publicPages = [
